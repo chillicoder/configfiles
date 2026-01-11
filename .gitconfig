@@ -1,0 +1,8 @@
+[user]
+	name = Martin Trejo
+	email = chilli.coder@gmail.com
+[color]
+	status = auto
+	branch = auto
+[init]
+	defaultBranch = main
